@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Dublador do Coursera",
+  "version": "0.1.0",
+  "description": "Lê a legenda em português dos vídeos do Coursera com a voz natural do Edge, no lugar da voz original.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage"],
+  "icons": { "16": "icone16.png", "32": "icone32.png", "48": "icone48.png", "128": "icone128.png" },
+  "background": { "service_worker": "fundo.js" },
+  "action": { "default_icon": { "16": "icone16.png", "32": "icone32.png" }, "default_title": "Dublador do Coursera", "default_popup": "painel.html" },
+  "content_scripts": [
+    { "matches": ["https://*.coursera.org/*"], "js": ["comum.js", "trechos.js", "pagina.js"], "all_frames": true, "run_at": "document_idle" }
+  ]
+}

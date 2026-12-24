@@ -1,0 +1,31 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Dublador do Coursera</title>
+<style>
+:root{color-scheme:light dark;--f:#fff;--t:#1c1d21;--s:#5a5d66;--l:#d5d8df;--a:#0b57d0;--at:#fff}
+@media(prefers-color-scheme:dark){:root{--f:#1f2025;--t:#eceef3;--s:#adb1bc;--l:#41444e;--a:#a8c7fa;--at:#062e6f}}
+*{box-sizing:border-box}body{margin:0;width:300px;padding:16px;background:var(--f);color:var(--t);font:14px/1.4 "Segoe UI",system-ui,sans-serif}
+#ligado{width:100%;min-height:44px;border-radius:8px;border:1px solid var(--a);background:var(--f);color:var(--a);font:600 15px "Segoe UI",system-ui;cursor:pointer}
+#ligado[aria-pressed=true]{background:var(--a);color:var(--at)}
+#situacao{margin:10px 0 14px;min-height:20px;color:var(--s)}#situacao.erro{color:light-dark(#b3261e,#f2b8b5)}
+label{display:block;margin-top:12px;font-weight:600}label output{float:right;font-weight:400;color:var(--s);font-variant-numeric:tabular-nums}
+select,input{width:100%;margin-top:6px;accent-color:var(--a)}select{height:34px}
+.linha{display:flex;gap:8px;align-items:end}.linha select{flex:1}
+#testar{height:34px;padding:0 12px;border:1px solid var(--l);border-radius:6px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--a);outline-offset:2px}p.dica{margin:14px 0 0;color:var(--s);font-size:12.5px}
+</style>
+<button id="ligado" aria-pressed="true">Dublagem ligada</button>
+<div id="situacao" role="status"></div>
+<label for="voz">Voz</label>
+<div class="linha"><select id="voz">
+<option value="francisca">Francisca</option>
+<option value="antonio">Antônio</option>
+<option value="thalita">Thalita (mais expressiva)</option>
+<option value="maria">Maria (robótica, sem internet)</option>
+</select><button id="testar">Ouvir</button></div>
+<label for="maxVoz">Velocidade máxima da voz<output id="oMax"></output></label>
+<input id="maxVoz" type="range" min="1.2" max="2" step="0.1">
+<label for="volume">Volume da dublagem<output id="oVol"></output></label>
+<input id="volume" type="range" min="0.1" max="1" step="0.05">
+<label for="original">Volume da voz original<output id="oOri"></output></label>
+<input id="original" type="range" min="0" max="0.5" step="0.05">
+<p class="dica">Escolha 2x no próprio Coursera. Se a frase não couber na velocidade máxima da voz, o vídeo desacelera um pouco. Alt+D liga e desliga.</p>
+<script src="comum.js"></script><script src="painel.js"></script></html>

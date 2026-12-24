@@ -1,0 +1,34 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:04.000
+[MÚSICA] Olá, sejam bem-vindos ao curso.
+Hoje vamos falar sobre
+
+2
+00:00:04.000 --> 00:00:08.500
+aprendizado de máquina, e por que ele se tornou tão importante. Vocês
+
+3
+00:00:08.500 --> 00:00:12.000
+já devem ter ouvido falar de redes neurais, certo?
+
+4
+00:00:12.500 --> 00:00:18.000
+Pois bem: uma rede neural é um conjunto de camadas que transforma dados de entrada em previsões, ajustando seus pesos
+
+5
+00:00:18.000 --> 00:00:22.000
+a cada exemplo que observa durante o treinamento.
+
+6
+00:00:25.000 --> 00:00:29.000
+Vamos começar com um exemplo simples.
+
+7
+00:00:29.000 --> 00:00:35.000
+Imagine que queremos prever o preço de uma casa a partir do seu tamanho, da localização e do número de quartos.
+
+8
+00:00:35.000 --> 00:00:41.000
+Primeiro coletamos os dados. Depois treinamos o modelo. Por fim, medimos o erro em casas que ele nunca viu.
